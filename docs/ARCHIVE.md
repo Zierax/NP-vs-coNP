@@ -405,7 +405,7 @@ first):
 ## 11. How to recover/freeze the deliverable
 
 ```bash
-cd .\RLTESTS
+cd .
 
 git add "N vs NP/ALL.md" \
         "NP vs co NP/ref_sat.py" \
