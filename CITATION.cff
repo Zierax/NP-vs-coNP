@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "NP vs co-NP: An Experimental Application of PTRR to Proof Complexity"
+abstract: >-
+  A research repository recording an experimental application of the PTRR
+  research programme to propositional proof complexity. It contains a verified
+  boundary map of where known proof-complexity techniques stop, a machine-checked
+  reduction of the NP vs co-NP target to Frege lower bounds, and an audit that
+  retracts claims which did not reproduce. It does not prove or claim any
+  achievement or progress on NP vs co-NP, which remains open.
+authors:
+  - family-names: "Salah"
+    given-names: "Ziad"
+    alias: "Zierax"
+type: software
+license: LicenseRef-Axiom-Public-License-1.0
+repository-code: "https://github.com/Zierax/NP-vs-coNP"
+keywords:
+  - proof complexity
+  - NP vs co-NP
+  - Frege
+  - AC0[p]-Frege
+  - PTRR
+  - human-AI collaboration
+references:
+  - type: generic
+    title: "PTRR research programme"
+    doi: "10.5281/zenodo.18873773"
+    authors:
+      - family-names: "Salah"
+        given-names: "Ziad"

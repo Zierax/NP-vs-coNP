@@ -1,0 +1,13 @@
+# This repository's Python harnesses use the STANDARD LIBRARY ONLY.
+# There is nothing to install for the Python gates:
+#
+#   python R73_regression.py
+#
+# The TLA+ gates additionally need Java >= 11 and tools/tla2tools.jar:
+#
+#   bash tools/fetch_tla.sh     # downloads the jar
+#   bash R74_tla_audit.sh
+#
+# Optional, only for the legacy scripts that were written against a numpy
+# autograd shim (not included in this release):
+#   numpy
