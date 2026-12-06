@@ -342,7 +342,7 @@ first):
 2. **Produce `docs/README_NvsNP.md`** — the high-level summary, so the human can read the entire effort in 5 minutes.
 3. **Run `R80_validate.py`** to certify the whole thing re-runs green.
 4. **Delete** the 75+ ineffective overhead from `psi_constructor.py`'s stale `Verify` section (≈ 35KiB dead weight) — but only if a maintainer approves (I'm cautious; it's a documented artifact).
-5. **Prune 3 raw untracked outputs** (`RLTESTS/REPORT.md`, `axiom-mathV3.1.py`), only after preservation review.
+5. **Prune 3 raw untracked outputs** (`./REPORT.md`, `axiom-mathV3.1.py`), only after preservation review.
 
 ---
 
@@ -458,7 +458,7 @@ they were lost from the record.  `ALL.md` now contains:
 
 The rounds R52-R72 can be only partially reconstructed from the surviving
 scripts and logs in `NP vs co NP/`.  This is a real gap, recorded here rather
-than papered over.  Run `git log -- RLTESTS/N vs NP/ALL.md` to confirm what was
+than papered over.  Run `git log -- ./ALL.md` to confirm what was
 ever committed.
 
 **Lesson.**  Uncommitted research is not research -- it is a draft.  The
