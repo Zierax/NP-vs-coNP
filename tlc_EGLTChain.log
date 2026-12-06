@@ -1,0 +1,33 @@
+2026-07-18 12:10:10,035 INFO run_tlc: using jar: ./tools/tla2tools.jar
+2026-07-18 12:10:10,039 INFO run_tlc: invoking: java -jar ./tools/tla2tools.jar -config ./tla/EGLTChain.cfg ./tla/EGLTChain.tla
+2026-07-18 12:10:11,984 INFO run_tlc: TLC exit code: 0
+========================================================================
+TLC OUTPUT (stdout)
+========================================================================
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 43 and seed -2928744776785897708 with 1 worker on 16 cores with 1952MB heap and 64MB offheap memory [pid: 55232] (Linux 6.18.33.2-microsoft-standard-WSL2 amd64, Debian 25.0.3 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file ./tla/EGLTChain.tla
+Parsing file /tmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module EGLTChain
+Starting... (2026-07-18 12:10:11)
+Computing initial states...
+Finished computing initial states: 2 distinct states generated at 2026-07-18 12:10:11.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 2.2E-19
+4 states generated, 2 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 1.
+The average outdegree of the complete state graph is 0 (minimum is 0, the maximum 0 and the 95th percentile is 0).
+Finished in 01s at (2026-07-18 12:10:11)
+
+========================================================================
+TLC SUMMARY
+  Finished: Finished computing initial states: 2 distinct states generated at 2026-07-18 12:10:11.
+  Model checking: Model checking completed. No error has been found.
+========================================================================
+VERDICT: PASS (no invariant violations; model check succeeded)
+========================================================================
